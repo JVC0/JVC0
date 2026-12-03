@@ -19,7 +19,17 @@ jobs:
       - name: Generate profile summary cards
         uses: vn7n24fzkq/github-profile-summary-cards@release
         env:
+          # Uses the SUMMARY_GITHUB_TOKEN secret (includes private repos) if set, otherwise public data only
           GITHUB_TOKEN: ${{ secrets.SUMMARY_GITHUB_TOKEN || secrets.GITHUB_TOKEN }}
         with:
           USERNAME: ${{ github.repository_owner }}
-          BRANCH_NAME: main
+          THEME: github_dark
+          AUTO_PUSH: false
+
+      - name: Deploy cards to stats branch
+        uses: peaceiris/actions-gh-pages@v4
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_dir: ./profile-summary-card-output
+          publish_branch: stats
+          commit_message: "Update profile stats [skip ci]"

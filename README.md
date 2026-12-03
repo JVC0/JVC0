@@ -87,12 +87,12 @@ backed by solid web and backend experience.
 ## 📊 GitHub Stats
 
 <div align="center">
-  <img src="./profile-summary-card-output/github_dark/0-profile-details.svg" alt="Profile details" />
+  <img src="https://raw.githubusercontent.com/JVC0/JVC0/stats/github_dark/0-profile-details.svg" alt="Profile details" />
 </div>
 
 <div align="center">
-  <img src="./profile-summary-card-output/github_dark/3-stats.svg" height="165" alt="GitHub stats" />
-  <img src="./profile-summary-card-output/github_dark/2-most-commit-language.svg" height="165" alt="Top languages by commit" />
+  <img src="https://raw.githubusercontent.com/JVC0/JVC0/stats/github_dark/3-stats.svg" height="165" alt="GitHub stats" />
+  <img src="https://raw.githubusercontent.com/JVC0/JVC0/stats/github_dark/2-most-commit-language.svg" height="165" alt="Top languages by commit" />
 </div>
 
 ---
